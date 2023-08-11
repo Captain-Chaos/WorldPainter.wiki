@@ -33,22 +33,22 @@ You can provide a script name and description with
 //script.description=This is my hello world script\nand it supports multi line descriptions!
 ```
 
-your script is executed using js.eval (i think, at least) and the interpreter (Nashorn) supports ecma 5.1 syntax.
+your script is executed using js.eval (i think, at least) and the interpreter (Nashorn) supports ecma 5.1 syntax.  
 This [java class: ScriptRunner](https://github.com/Captain-Chaos/WorldPainter/blob/0bf805151b60658f8f7809a02cde380b7bbd028a/WorldPainter/WPGUI/src/main/java/org/pepsoft/worldpainter/tools/scripts/ScriptRunner.java) reads, parses, compiles and executes the script.
 Please note, that the executing js environment is Nashorn (which is a JS interpreter for Java by Oracle) and not node.js.  
-This means common functions like console.log are not provided, as these are NodeJS specifics, not ECMA5.1
+This means common functions like console.log are not provided, as these are NodeJS specifics, not ECMA5.1.  
 Nashorn provides some alternatives: print("hello world") instead of console.log("hello world") for example.
 
 ## Pre Provided functionality:
-Worldpainter supplies some functionality already in form of the (Scripting Context)[https://github.com/Captain-Chaos/WorldPainter/blob/0bf805151b60658f8f7809a02cde380b7bbd028a/WorldPainter/WPCore/src/main/java/org/pepsoft/worldpainter/tools/scripts/ScriptingContext.java#L39]
+Worldpainter supplies some functionality already in form of the [Scripting Context](https://github.com/Captain-Chaos/WorldPainter/blob/0bf805151b60658f8f7809a02cde380b7bbd028a/WorldPainter/WPCore/src/main/java/org/pepsoft/worldpainter/tools/scripts/ScriptingContext.java#L39)  
 it provides pre-implemented operations such as loading worlds, creating filters, applying terrain and exporting worlds (and more)
-(Scriping Context Examples)[https://www.worldpainter.net/trac/wiki/Scripting/API]
+[Scriping Context Examples](https://www.worldpainter.net/trac/wiki/Scripting/API)
 
 Worldpainter (WP) provides some objects to the executing environment: 
 - argv
-- params
-- world
-- dimension
+- params (string array)
+- [world](https://github.com/Captain-Chaos/WorldPainter/blob/0bf805151b60658f8f7809a02cde380b7bbd028a/WorldPainter/WPCore/src/main/java/org/pepsoft/worldpainter/World2.java)
+- [dimension](https://github.com/Captain-Chaos/WorldPainter/blob/0bf805151b60658f8f7809a02cde380b7bbd028a/WorldPainter/WPCore/src/main/java/org/pepsoft/worldpainter/Dimension.java)
 - DataSize
 - scriptDir  
 you can access them directly in your script:
