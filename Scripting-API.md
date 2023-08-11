@@ -1,4 +1,4 @@
-# WORK IN PROGRESS, INFORMATION MIGHT BE WRONG OR INCOMPLETE
+(WORK IN PROGRESS, INFORMATION MIGHT BE WRONG OR INCOMPLETE)
 # Running Javascript files in worldpainter
 Worldpainter allows to execute JS files during runtime from Toolbar > Tools > Run Script.
 The JS script is loaded in when the user selects it, and searched for parameter definitions at the file start.
@@ -13,6 +13,12 @@ if you defined a parameter like this:
 //script.param.maxSurface.default=500
 //script.param.maxSurface.displayName=Max Surface value
 ```
+
+you can access parameters during runtime like this:
+```js
+var maxSurface = params["maxSurface"]; //type number
+print("max surface input:" + maxSurface);
+```
 other available parameter types are: 
 - string
 - integer
@@ -21,11 +27,7 @@ other available parameter types are:
 - file
 - boolean
 
-you can access parameters during runtime like this:
-```js
-var maxSurface = params["maxSurface"]; //type number
-print("max surface input:" + maxSurface);
-```
+
 
 You can provide a script name and description with
 ```js
