@@ -19,9 +19,10 @@ print("max surface input:" + maxSurface);
 ```
 
 your script is executed using js.eval and the interpreter can handle ecma 5.1 syntax.
-Please note, that the executing environment is Nashorn (which is a JS interpreter for Java) and not node.js.  
+This (java class)[https://github.com/Captain-Chaos/WorldPainter/blob/0bf805151b60658f8f7809a02cde380b7bbd028a/WorldPainter/WPGUI/src/main/java/org/pepsoft/worldpainter/tools/scripts/ScriptRunner.java] executes the script.
+Please note, that the executing js environment is Nashorn (which is a JS interpreter for Java) and not node.js.  
 This means common functions like console.log are not provided, as these are NodeJS specifics, not ECMA5.1
-Nashorn provides some alternatives (print("hello world") instead of console.log("hello world") for example.
+Nashorn provides some alternatives: print("hello world") instead of console.log("hello world") for example.
 
 ## Pre Provided functionality:
 Worldpainter (WP) provides some JS objects to the running environment: params-array, dimension, world, ...?
