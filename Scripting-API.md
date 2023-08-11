@@ -1,5 +1,5 @@
-(WORK IN PROGRESS, INFORMATION MIGHT BE WRONG OR INCOMPLETE)
 # Running Javascript files in worldpainter
+(WORK IN PROGRESS, INFORMATION MIGHT BE WRONG OR INCOMPLETE)  
 Worldpainter allows to execute JS files during runtime from Toolbar > Tools > Run Script.
 The JS script is loaded in when the user selects it, and searched for parameter definitions at the file start.
 The parsed parameters are then offered as input fields to the user.
